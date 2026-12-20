@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_maintenance_core;
 
 import std;
 

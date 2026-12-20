@@ -1,7 +1,7 @@
 namespace industry_maintenance;
 
 import std;
-import .internal.core;
+import .internal.industry_maintenance_core;
 
 struct MaintenancePlan {
     ok:      bool = false,
@@ -21,7 +21,7 @@ fn due_date(last_day: i64, interval_days: i64, remaining_run_days: i64, now_day:
     }
     let cal_due = last_day + interval_days;
     let run_due = now_day + remaining_run_days;
-    let next_due = core::min_i64(cal_due, run_due);
+    let next_due = industry_maintenance_core::min_i64(cal_due, run_due);
     let overdue = now_day > next_due;
     return MaintenancePlan { ok: true, rc: 0, due_day: next_due, overdue: overdue };
 }
