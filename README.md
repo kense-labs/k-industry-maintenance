@@ -1,6 +1,6 @@
 # k-industry-maintenance
 
-K1859 · 维护日程计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1859 · 维护日程计算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 预防性设备维护日程计算，综合日历周期与运行时长上限取最早到期日并判定是否已逾期，拒绝非正周期或非法时钟。
 
@@ -11,7 +11,7 @@ K1859 · 维护日程计算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_maintenance;`：
 
 ```sh
-k add kense-labs/k-industry-maintenance --version "^0.1.0"
+k add kense-labs/k-industry-maintenance --version "^0.1.1"
 k lock
 k audit
 ```
