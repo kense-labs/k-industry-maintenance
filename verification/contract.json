@@ -1,0 +1,8 @@
+{
+  "scope": "预防性设备维护日程计算，综合日历周期与运行时长上限取最早到期日并判定是否已逾期，拒绝非正周期或非法时钟。",
+  "domain": "当前日、上次维护日、周期与逾期边界共 16 组维护日程验证。",
+  "mutant": [
+    "    let overdue = now_day > next_due;",
+    "    let overdue = now_day >= next_due;"
+  ]
+}
