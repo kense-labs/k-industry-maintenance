@@ -10,12 +10,12 @@ struct MaintenancePlan {
     overdue: bool = false,
 }
 
-fn maintenance_diagnostic(rc: i64) -> const u8[:] {
+inline fn maintenance_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid_maintenance_schedule_params";
 }
 
-fn due_date(last_day: i64, interval_days: i64, remaining_run_days: i64, now_day: i64) -> MaintenancePlan {
+inline fn due_date(last_day: i64, interval_days: i64, remaining_run_days: i64, now_day: i64) -> MaintenancePlan {
     if last_day < 0 || interval_days <= 0 || remaining_run_days < 0 || now_day < last_day {
         return MaintenancePlan { ok: false, rc: 1, .. };
     }
